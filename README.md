@@ -42,3 +42,5 @@ Use **Download raw data (.xls)** from the UI or visit:
 ## Notes
 
 The scraper uses label-based text matching and may need tuning if Moltbook changes front-page wording.
+
+<!-- Codex automatic review check 5 (after TAITRA disconnect). Safe to close. -->
